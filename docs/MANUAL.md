@@ -1,42 +1,92 @@
-# πMenT 0.1.1 — manual
+# πMenT 0.3.2 — manual
 
-Touching a control brings up its Q-Link bank. Each page has two, A and B.
+πMenT has four pages. Every knob has its own Q-Link: touching a knob brings up its bank, A or B. Buttons are set on screen.
 
-## OSC
+πMenT opens on the INIT preset, a simple sound to start from.
 
-![OSC](images/osc.png)
+## OSC / MIX
 
-WAVE selects each oscillator's waveform: TRIANGLE, SAW, SQUARE, PULSE, PWM, STEPS, DOUBLE, BURST, CLICK, RANDOM, HARMONICS or OFF. PULSE WIDTH affects PULSE and PWM. SEMITONE and DETUNE offset oscillator 2.
+![OSC / MIX page](images/osc.png)
 
-MIX sets levels, noise, saturation (OVERDRIVE) and volume.
+**OSC 1 and OSC 2**
 
-![Wave menu](images/wave-menu.png)
+- WAVE picks the waveform from a list.
+- Touch the five lights to set OCTAVE 1; OCTAVE 2 has its own knob.
+- SEMITONE and DETUNE offset oscillator 2; TUNE tunes the instrument.
+- PULSE WIDTH affects two waveforms only: it sets the width of PULSE and the amount of movement of PWM.
+
+![Waveform list](images/wave-menu.png)
+
+**WHEELS, GLIDE and velocity**
+
+- BEND sets the pitch wheel range, MOD the amount of vibrato from the modulation wheel.
+- MODE picks the glide type, TIME its duration. AUTO only glides on tied notes; GLISSANDO moves in semitones.
+- VEL TO AMP and VEL TO FILTER set how much playing harder changes the sound.
+
+![Glide modes](images/glide-menu.png)
+
+**MIX**
+
+- OVERDRIVE pushes the signal into the filter.
+- UNISON stacks all four voices on the same note and spreads them in stereo. The value shown is the detune amount. It works in MONO, in DUO and with the arpeggiator, but has no effect with four voices.
+
+## FILTER / ENV
+
+![FILTER / ENV page](images/filter.png)
+
+**LFO**
+
+- The top button picks the shape (list on the PLAY page); SYNC locks RATE to the tempo.
+- TO FILTER and TO PITCH send the LFO to the cutoff and the pitch, in either direction.
+- FADE IN brings the effect in gradually.
+
+**FILTER**
+
+- LP, BP or HP. CUTOFF sets the cutoff; SEPARATION spreads the two halves of the filter.
+- ENVELOPE sets the filter envelope amount, in either direction. KEY TRACK follows the keyboard.
+
+**ENVELOPES AND TRIGGERING**
+
+- One row for volume (AMP), one for the filter (FILTER). You can also drag both at the bottom of the screen.
+- When the filter SUSTAIN is at zero, its RELEASE becomes DELAY: the envelope starts after that delay.
+- TRIGGER: SINGLE keeps the running envelope on tied notes; MULTI restarts it on every note.
+- VOICES: MONO, DUO (one note per oscillator) or four voices.
+- ARP starts the arpeggiator.
+
+**LATCH**
+
+- With the arpeggiator, the notes keep playing after release.
+- Without it, the note is held: ideal for drones. A new key replaces it, and turning LATCH off releases it. LATCH also holds two notes in DUO and a chord with four voices.
 
 ## HARMONICS
 
-![HARMONICS](images/harmonics.png)
+![HARMONICS, oscillator 1](images/harmonics.png)
 
-Pick OSC 1 or OSC 2, then draw the 24 harmonics with a finger. SAW, SQUARE and ORGAN are starting points, RAND randomises, CLEAR erases and COPY copies to the other oscillator. You hear the result when WAVE is set to HARMONICS. Q-Link bank A follows the group of eight bars you touched.
+Pick OSC 1 or OSC 2, then draw the 24 harmonics with a finger. You hear the result when WAVE is set to HARMONICS.
 
-## FILTER
+- SAW, SQUARE and ORGAN are starting points. RAND randomises, CLEAR erases, COPY copies to the other oscillator. All except COPY switch the oscillator to HARMONICS.
+- LEVEL and the main data wheel set the framed column. Choose it by touch or with HARMONIC.
+- In bank A, the Q-Links set eight harmonics at once: the group of the chosen column.
 
-![FILTER](images/filter.png)
+![HARMONICS, oscillator 2](images/harmonics-osc2.png)
 
-LP, BP or HP. SEPARATION spreads the two halves of the filter. ENVELOPE and LFO modulate the cutoff in either direction. KEY TRACK follows the keyboard.
+## PLAY
 
-## ENVELOPES
+![PLAY page](images/play.png)
 
-![ENVELOPES](images/envelopes.png)
+A larger view of the LFO, the voices, the glide and the arpeggiator.
 
-One envelope for volume, one for the filter, edited on the graph or with the knobs. TRIGGER SINGLE keeps the running envelope on tied notes; MULTI restarts it on every note.
+**LFO shapes**
 
-## LFO / PLAY
+![LFO shapes](images/lfo-menu.png)
 
-![LFO / PLAY](images/lfo-play.png)
+FILTER ENV uses the filter envelope, KEYBOARD follows the note played, RANDOM picks random values.
 
-- **LFO**: six shapes, including the filter envelope and the keyboard. SYNC locks RATE to the tempo. FADE IN brings the effect in gradually.
-- **VOICES**: MONO, DUO (one note per oscillator) or 4 VOICES.
-- **GLIDE**: FIXED, AUTO or GLISSANDO; TIME sets the duration.
-- **ARP**: always tempo-synced. LATCH holds the notes after release; a new chord replaces the old one.
+**Arpeggiator**
 
-![Arp modes](images/arp-mode.png)
+![Arpeggiator modes](images/arp-menu.png)
+
+- RATE: speed, always locked to the tempo.
+- OCTAVES: range.
+- GATE: note length.
+- SWING: delay of every other step.
